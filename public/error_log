@@ -1,0 +1,5 @@
+[02-Aug-2022 05:37:32 America/New_York] PHP Notice:  Trying to access array offset on value of type bool in /home/utcwfugp/rmc.utcworld.net/public/edit_index.php on line 2
+[02-Aug-2022 05:37:32 America/New_York] PHP Fatal error:  Uncaught Error: Function name must be a string in /home/utcwfugp/rmc.utcworld.net/public/edit_index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/utcwfugp/rmc.utcworld.net/public/edit_index.php on line 2

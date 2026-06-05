@@ -1,0 +1,1 @@
+[02-Aug-2022 05:37:48 America/New_York] PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in /home/utcwfugp/rmc.utcworld.net/database/factories/main_UserFactory.php on line 4
